@@ -1950,6 +1950,11 @@
     "description": "FULCRUMSEC - threatspians@fulcrumsec.net - 969F8BE40B09537CD2A5038B9DA4BADE71C5F35DD666CC0D7632A6812D7AF72626D422D22540 (Tox)"
   },
   {
+    "indicator": "http://4j3hynfuxwmbxwc7oaama34o4bj7h6p37pzljbpu4gn7hjbkes42lsyd.onion",
+    "category": "ransomware_gang",
+    "description": "PUPPETEER"
+  },
+  {
     "indicator": "http://4k6plf4h2cm2nco6ae3inrsxnmqgl6lllmwefydhnlcq4tuhwbj4qpad.onion",
     "category": "ransomware_gang",
     "description": "M3RX"
@@ -3323,6 +3328,11 @@
     "indicator": "http://orfc3joknhrzscdbuxajypgrvlcawtuagbj7f44ugbosuvavg3dc3zid.onion",
     "category": "ransomware_gang",
     "description": "TRISEC - https://t.me/Trise_vision"
+  },
+  {
+    "indicator": "http://osiris3cis6yty3tv3itsqw5ks6ovhqursfezkogmtian47synembtad.onion",
+    "category": "ransomware_gang",
+    "description": "OSIRIS( - Tox 0C0DA11B968A62B5C51D509A863F9D7CC3E93E849B68DA0D6B293F6317C39545FFEB2D816F43 - Session 05a3822ca6625750b845f2c19ba41f0a2dc18017a41e4c258f199063f50e67c919"
   },
   {
     "indicator": "http://owt3kwkxod2pvxlv3uljzskfhebhrhoedrh5gqrxyyd6rrco4frzj5ad.onion",
