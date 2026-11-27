@@ -4580,14 +4580,9 @@
     "description": "Universe Cloud"
   },
   {
-    "indicator": "https://t.me/+-ojdpM4FCPA1MzAx",
+    "indicator": "https://t.me/+-LnbBPs3xMo0ZWQ0",
     "category": "telegram_threat_actors",
     "description": "NoName057(16) - ES"
-  },
-  {
-    "indicator": "https://t.me/+1QpgQXid7A85NWRh",
-    "category": "telegram_threat_actors",
-    "description": "NoName057(16) eng vers"
   },
   {
     "indicator": "https://t.me/+35h5P-WxO6MyMTJh",
@@ -4598,6 +4593,11 @@
     "indicator": "https://t.me/+3ZYKShO-lpM2NTM1",
     "category": "telegram_threat_actors",
     "description": "Escanors Official"
+  },
+  {
+    "indicator": "https://t.me/+49cZBMi4e605ZmJi",
+    "category": "telegram_threat_actors",
+    "description": "team1914_ru | Type of attacks: DDoS"
   },
   {
     "indicator": "https://t.me/+5Q-AbruRPvs1ODg1",
@@ -4650,12 +4650,17 @@
     "description": "Hyder_N3x Buckup Channel | Type of attacks: DDoS"
   },
   {
+    "indicator": "https://t.me/+dfsmbbuDp4s5YzJk",
+    "category": "telegram_threat_actors",
+    "description": "NoName057(16) - FR"
+  },
+  {
     "indicator": "https://t.me/+DrRnoicKhmM2NjBl",
     "category": "telegram_threat_actors",
     "description": "SH - PART 5"
   },
   {
-    "indicator": "https://t.me/+EAXSh4Lu20cwMzRh",
+    "indicator": "https://t.me/+eb5QyBumgG4xOGU9",
     "category": "telegram_threat_actors",
     "description": "NoName057(16) - RU"
   },
@@ -4690,11 +4695,6 @@
     "description": "SH - PART 2"
   },
   {
-    "indicator": "https://t.me/+IXLNLLsXEg83OGUx",
-    "category": "telegram_threat_actors",
-    "description": "NoName057(16) - IT"
-  },
-  {
     "indicator": "https://t.me/+jCjbvdsUSJIzN2Vl",
     "category": "telegram_threat_actors",
     "description": "The Collective Sentinel"
@@ -4715,9 +4715,19 @@
     "description": "Bucket Leaks | Type of attacks: Data Leaks"
   },
   {
+    "indicator": "https://t.me/+L6MrKnau6XoyY2Q1",
+    "category": "telegram_threat_actors",
+    "description": "NoName057(16) - DE"
+  },
+  {
     "indicator": "https://t.me/+Lj3K9WgZFrxkNDY1",
     "category": "telegram_threat_actors",
     "description": "OBSCURION"
+  },
+  {
+    "indicator": "https://t.me/+lmmAJ5BGCn9lMWJl",
+    "category": "telegram_threat_actors",
+    "description": "NoName057(16) - IT"
   },
   {
     "indicator": "https://t.me/+lPVDPudjxSE0M2Q1",
@@ -4770,11 +4780,6 @@
     "description": "For Close System - F.C.S"
   },
   {
-    "indicator": "https://t.me/+tFkAL9_LZYRjZTNh",
-    "category": "telegram_threat_actors",
-    "description": "NoName057(16) - DE"
-  },
-  {
     "indicator": "https://t.me/+uIojmLMIJz0yNzIy",
     "category": "telegram_threat_actors",
     "description": "Hunting for Data | Type of attacks: Data Leak"
@@ -4810,12 +4815,12 @@
     "description": "Escanors Marketplace"
   },
   {
-    "indicator": "https://t.me/+y58X1DJL5DdmZTNi",
+    "indicator": "https://t.me/+y5wwDVXk9Yg0NWQx",
     "category": "telegram_threat_actors",
-    "description": "Team1914_official_Chat | Type of attacks: DDoS"
+    "description": "NoName057(16) eng vers"
   },
   {
-    "indicator": "https://t.me/+y5wwDVXk9Yg0NWQx",
+    "indicator": "https://t.me/+ye4j_c5d3WNiMjky",
     "category": "telegram_threat_actors",
     "description": "NoName057(16) eng vers"
   },
@@ -6383,6 +6388,11 @@
     "indicator": "https://t.me/team1914_backup",
     "category": "telegram_threat_actors",
     "description": "Team1914_backup | Type of attacks: DDoS"
+  },
+  {
+    "indicator": "https://t.me/team1914_official",
+    "category": "telegram_threat_actors",
+    "description": "Team1914_official_Chat | Type of attacks: DDoS"
   },
   {
     "indicator": "https://t.me/team1916",
