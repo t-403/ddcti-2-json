@@ -125,6 +125,11 @@
     "description": "SOFTXAKER"
   },
   {
+    "indicator": "http://g5dvsobdytf36bla2rt6l7whv7yl3ewzc5dz2hkpl4r525tnyspa4ryd.onion/",
+    "category": "forum",
+    "description": "INTELFORUMS (Dark)"
+  },
+  {
     "indicator": "http://g66ol3eb5ujdckzqqfmjsbpdjufmjd5nsgdipvxmsh7rckzlhywlzlqd.onion",
     "category": "forum",
     "description": "DREAD"
@@ -393,6 +398,11 @@
     "indicator": "https://cardmafia.cc",
     "category": "forum",
     "description": "CARDMAFIA"
+  },
+  {
+    "indicator": "https://cayenne.to/",
+    "category": "forum",
+    "description": "CAYENNE"
   },
   {
     "indicator": "https://center-club.io",
@@ -737,7 +747,7 @@
   {
     "indicator": "https://intelforums.cc",
     "category": "forum",
-    "description": "INTELFORUMS"
+    "description": "INTELFORUMS - [Telegram channel](https://t.me/intelforums), [Telegram group](https://t.me/loungexo)"
   },
   {
     "indicator": "https://korovka.cc",
@@ -2045,6 +2055,11 @@
     "description": "DAIXIN"
   },
   {
+    "indicator": "http://7vqintzesluik6z7wmn74gzhwdq4pihom5yfxpbm3sle72qjz424q2yd.onion",
+    "category": "ransomware_gang",
+    "description": "H4X0R LAAB - 0592a1517e2dc9b642dfa73b8f5f73faa1a454cf594b5deef3fa4a8ee79560fb0a"
+  },
+  {
     "indicator": "http://7zvu7njrx7q734kvk435ntuf37gfll2pu46fmrfoweczwpk2rhp444yd.onion",
     "category": "ransomware_gang",
     "description": "ECH0RAIX"
@@ -2450,6 +2465,11 @@
     "description": "BIANLIAN (I2P mirror) - A4B3B0845DA242A64BF17E0DB4278EDF85855739667D3E2AE8B89D5439015F07E81D12D767FC"
   },
   {
+    "indicator": "http://erisnstxe5jcprkygyznvvftzoqi2cz6dk2sibjxwz4jia6cafzfn3ad.onion",
+    "category": "ransomware_gang",
+    "description": "BLACK-ERIS - 03EC77AC7B84488DAF24A10441CBEC37D0632CB3D0CAA16B495CA4619CBF3F6730FA3ABE2D45"
+  },
+  {
     "indicator": "http://espeonsh2drryv4bsonur5ud7d6gooho2mvktqdmakdpoxkwwersinid.onion",
     "category": "ransomware_gang",
     "description": "SHINYHUNTERS"
@@ -2543,6 +2563,11 @@
     "indicator": "http://gunrabxbig445sjqa535uaymzerj6fp4nwc6ngc2xughf2pedjdhk4ad.onion",
     "category": "ransomware_gang",
     "description": "FRESH GUNRA"
+  },
+  {
+    "indicator": "http://h6eosgn6e2lcqwczsp4ktgww3uhmaqyylk75exsnhityjn6pcbd57sqd.onion",
+    "category": "ransomware_gang",
+    "description": "TAKAHASHI - 058c6fbde80e188e3a343eb42fcc69b2e5a4981ecf99312cf486be7c136d4fac16"
   },
   {
     "indicator": "http://handala-alert.to",
@@ -2745,6 +2770,11 @@
     "description": "KAWA - 6A340207246B47E37F6D094D2236E5C6242B6E4461EEF8021FED2C9855240C3E11AEE886FAAF - kawa4096@onionmail.org"
   },
   {
+    "indicator": "http://kestraaaa7bgmb5cqqq3tyf2oywjagwz7ibcixfefsmsmbdzuy7nfuyd.onion",
+    "category": "ransomware_gang",
+    "description": "KESTRA - 7c5b942cf22e09bb3311b72e411c707723a34a6780bf39734376f82f16c80ddf"
+  },
+  {
     "indicator": "http://kill432ltnkqvaqntbalnsgojqqs2wz4lhnamrqjg66tq6fuvcztilyd.onion",
     "category": "ransomware_gang",
     "description": "KILLSEC - https://t.me/k1llsec"
@@ -2753,6 +2783,11 @@
     "indicator": "http://knight3xppu263m7g4ag3xlit2qxpryjwueobh7vjdc3zrscqlfu3pqd.onion",
     "category": "ransomware_gang",
     "description": "KNIGHT (ex CYCLOPS) - 9096AD7062A4232F5AA31C2F7C4DF0AC1EAD10B78D40A6A3328AD142A42B555E635954D8B6C5"
+  },
+  {
+    "indicator": "http://kotikkkgwkvwbvsy7ipjn5jvpo4ir7cvqc5w4aiemmjl5hugx5rb5fid.onion",
+    "category": "ransomware_gang",
+    "description": "KOTIK - 05deadcc103ccd2245c14a69b41fa75c017483d78d9f3da2eeb2a7fd7133d8291e"
   },
   {
     "indicator": "http://krakenccj3wr23452a4ibkbkuph4d6soyx2xgjoogtuamc3m7u7wemad.onion",
@@ -2808,6 +2843,11 @@
     "indicator": "http://lamashtux5j74mcm7lwwgn5yrvuwtrpxjoyendif3v3hrztjesfoyayd.onion/",
     "category": "ransomware_gang",
     "description": "Lamashtu"
+  },
+  {
+    "indicator": "http://lamz34cyea25fkfqhn5533gg4ghmf2jwardzhwb4qs453syjy46o3xyd.onion",
+    "category": "ransomware_gang",
+    "description": "ALDUIN - 058b3befaf833aba3f9de531dcc502a6b3e9b7cc54ae92405825b7509ce1723312"
   },
   {
     "indicator": "http://lc65fb3wrvox6xlyn4hklwjcojau55diqxxylqs4qsfng23ftzijnxad.onion",
@@ -3523,6 +3563,11 @@
     "indicator": "http://sarcomawmawlhov7o5mdhz4eszxxlkyaoiyiy2b5iwxnds2dmb4jakad.onion",
     "category": "ransomware_gang",
     "description": "SARCOMA - SarcomaGroup@onionmail.org - D7A5E0027572764BE600925712D079472FF950F954553FF07E823FF1D068C31292E5E5F31AE4"
+  },
+  {
+    "indicator": "http://satan5wg5u3vsfq3nwik4veuyilajbmfktc2swtrcouxkfrfu6hqzoid",
+    "category": "ransomware_gang",
+    "description": "SATAN RANSOMWARE 2.0"
   },
   {
     "indicator": "http://sbc2zv2qnz5vubwtx3aobfpkeao6l4igjegm3xx7tk5suqhjkp5jxtqd.onion",
@@ -4620,6 +4665,11 @@
     "description": "Openbullet Config Service"
   },
   {
+    "indicator": "https://t.me/+_kTrMenwSBo5OGMx",
+    "category": "telegram_threat_actors",
+    "description": "BLACK-ERIS | Type of attacks: Ransomware gang"
+  },
+  {
     "indicator": "https://t.me/+AAAAAFNLmVP0ZCy51tNOig",
     "category": "telegram_threat_actors",
     "description": "Forum"
@@ -4753,6 +4803,11 @@
     "indicator": "https://t.me/+O7yT5lylY89lMTcy",
     "category": "telegram_threat_actors",
     "description": "TCG"
+  },
+  {
+    "indicator": "https://t.me/+PugKarImuyQ1NDI1",
+    "category": "telegram_threat_actors",
+    "description": "BreachForums (bf.st) | Type of attacks: Forum"
   },
   {
     "indicator": "https://t.me/+q3YVsglIc-c0ZTQx",
@@ -5062,7 +5117,7 @@
   {
     "indicator": "https://t.me/breaches",
     "category": "telegram_threat_actors",
-    "description": "Breaches (breached.st forum)"
+    "description": "Breaches: Data Marketplace"
   },
   {
     "indicator": "https://t.me/Breachforumsh",
