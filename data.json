@@ -4180,6 +4180,11 @@
     "description": "ETHICS"
   },
   {
+    "indicator": "https://ezvw4idjvv6yr3jyp6erripods5opasz6fsxzgxpg7kmmbzpvnpxhzqd.onion",
+    "category": "ransomware_gang",
+    "description": "THECABAL - B98039242A4C30F2C206026256E6CBECFA987162A226E5278F1EA931114DE7585E12F1E17446 - https://t.me/feral"
+  },
+  {
     "indicator": "https://fyenuhkq3pfhnbpidj5jm2fl2lryxip4byhg6eozynrnlomu4szf2nyd.onion",
     "category": "ransomware_gang",
     "description": "ZAWOO"
