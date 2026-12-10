@@ -2115,6 +2115,11 @@
     "description": "AVOS - YES"
   },
   {
+    "indicator": "http://azurir2zeebfxsc7qh6scodaywvjlwkxft4tsfefybhxwoglhp5poiqd.onion",
+    "category": "ransomware_gang",
+    "description": "AZUR - 05cd5cef689eeaf97c5e153cd6e1d4e0659edc4b37c9df850de4485ec67106ea4c"
+  },
+  {
     "indicator": "http://b2ykcy2gcug4gnccm6hnrb5xapnresmyjjqgvhafaypppwgo4feixwyd.onion",
     "category": "ransomware_gang",
     "description": "BLACKSHRANTAC"
