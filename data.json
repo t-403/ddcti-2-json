@@ -490,7 +490,7 @@
     "description": "DARKCLUB"
   },
   {
-    "indicator": "https://darkforums.as/",
+    "indicator": "https://darkforums.ru/",
     "category": "forum",
     "description": "DARKFORUMS (Deep)"
   },
@@ -1918,6 +1918,11 @@
     "indicator": "http://34o4m3f26ucyeddzpf53bksy76wd737nf2fytslovwd3viac3by5chad.onion",
     "category": "ransomware_gang",
     "description": "FRAG"
+  },
+  {
+    "indicator": "http://34u6q7tpgeosxhpow4yso3r2oa5odaaafh4uuflc7lp7wamlyvbenaid.onion",
+    "category": "ransomware_gang",
+    "description": "VEN0M"
   },
   {
     "indicator": "http://37lfmtakhknzx5t6k57ieijkiqrc4c3kpimfvrmafva25ut2tknvw3yd.onion",
@@ -3358,6 +3363,11 @@
     "indicator": "http://omegalock5zxwbhswbisc42o2q2i54vdulyvtqqbudqousisjgc7j7yd.onion",
     "category": "ransomware_gang",
     "description": "0mega (Dark)"
+  },
+  {
+    "indicator": "http://onpwnepzp6klxlbywsmynyfxsbfnm4jfksrcztni4dbngkzbf2nb3mqd.onion",
+    "category": "ransomware_gang",
+    "description": "ONSLAUGHT"
   },
   {
     "indicator": "http://onyxcym4mjilrsptk5uo2dhesbwntuban55mvww2olk5ygqafhu3i3yd.onion/",
@@ -5013,6 +5023,11 @@
     "indicator": "https://t.me/APTIRGC",
     "category": "telegram_threat_actors",
     "description": "APT IRGC"
+  },
+  {
+    "indicator": "https://t.me/Aptlazarus",
+    "category": "telegram_threat_actors",
+    "description": "APT38 LAZARUS GROUP"
   },
   {
     "indicator": "https://t.me/arabghostschat",
