@@ -1922,7 +1922,7 @@
   {
     "indicator": "http://34u6q7tpgeosxhpow4yso3r2oa5odaaafh4uuflc7lp7wamlyvbenaid.onion",
     "category": "ransomware_gang",
-    "description": "VEN0M"
+    "description": "VENOM"
   },
   {
     "indicator": "http://37lfmtakhknzx5t6k57ieijkiqrc4c3kpimfvrmafva25ut2tknvw3yd.onion",
@@ -2108,6 +2108,11 @@
     "indicator": "http://arvinc7prj6ln5wpd6yydfqulsyepoc7aowngpznbn3lrap2aib6teid.onion",
     "category": "ransomware_gang",
     "description": "ARVIN"
+  },
+  {
+    "indicator": "http://au7cl4uhmcu4m4ewlesyjvvobaenjaiutnccs4rv2qbooz5hvi7g4lad.onion",
+    "category": "ransomware_gang",
+    "description": "SHARD"
   },
   {
     "indicator": "http://avosjon4pfh3y7ew3jdwz6ofw7lljcxlbk7hcxxmnxlh5kvf2akcqjad.onion",
