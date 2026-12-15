@@ -3545,6 +3545,11 @@
     "description": "RUN SOME WARES"
   },
   {
+    "indicator": "http://rosamujzs7nmgesuhdijcky3rksc5f7y5mlq6p7nv6cinse432vex3yd.onion",
+    "category": "ransomware_gang",
+    "description": "SUB-ROSA"
+  },
+  {
     "indicator": "http://royal2xthig3ou5hd7zsliqagy6yygk2cdelaxtni2fyad6dpmpxedid.onion",
     "category": "ransomware_gang",
     "description": "ROYAL (Victims Page)"
