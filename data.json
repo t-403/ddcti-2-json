@@ -1940,6 +1940,11 @@
     "description": "ABYSS"
   },
   {
+    "indicator": "http://3l6udyjwn7oixuozl4j4m73r7dv4tnlonnwwwztnnfotzfpknyzbioqd.onion",
+    "category": "ransomware_gang",
+    "description": "Sanguis"
+  },
+  {
     "indicator": "http://3pxt6o2ipwnfbgqvknydkizry5fysq4jmktxmrnfdgiii4fdkwfsliqd.onion",
     "category": "ransomware_gang",
     "description": "BOLT"
@@ -2573,6 +2578,11 @@
     "indicator": "http://gookie256cvccntvenyxrvn7ht73bs6ss3oj2ocfkjt5y6vq6gfi2tad.onion",
     "category": "ransomware_gang",
     "description": "HELLO GOOKIE"
+  },
+  {
+    "indicator": "http://gorgona6rvmnbva6bpzkxhu2z3kwxzkw542mqpfncrrzrhgwbhyb7eqd.onion",
+    "category": "ransomware_gang",
+    "description": "GORGONA"
   },
   {
     "indicator": "http://gunrabxbig445sjqa535uaymzerj6fp4nwc6ngc2xughf2pedjdhk4ad.onion",
