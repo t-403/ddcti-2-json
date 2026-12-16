@@ -2815,6 +2815,11 @@
     "description": "KOTIK - 05deadcc103ccd2245c14a69b41fa75c017483d78d9f3da2eeb2a7fd7133d8291e"
   },
   {
+    "indicator": "http://kqbxsapxab55zxvxg5rlsb463tiudfxion722xl2jd4sxgi5lbueplqd.onion",
+    "category": "ransomware_gang",
+    "description": "TEMPEST - tempestransomgroup@onionmail.org"
+  },
+  {
     "indicator": "http://krakenccj3wr23452a4ibkbkuph4d6soyx2xgjoogtuamc3m7u7wemad.onion",
     "category": "ransomware_gang",
     "description": "Kraken"
@@ -4353,6 +4358,11 @@
     "indicator": "https://spycorp.pro",
     "category": "ransomware_gang",
     "description": "SPY CORPORATE"
+  },
+  {
+    "indicator": "https://tempestransom.com",
+    "category": "ransomware_gang",
+    "description": "TEMPEST - tempestransomgroup@onionmail.org"
   },
   {
     "indicator": "https://vipsuscription.org",
