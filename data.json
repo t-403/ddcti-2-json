@@ -6000,6 +6000,11 @@
     "description": "LougnPF (Pwnforums) | Type of attacks: Forum"
   },
   {
+    "indicator": "https://t.me/luckyhacker42",
+    "category": "telegram_threat_actors",
+    "description": "OxCloud Ops"
+  },
+  {
     "indicator": "https://t.me/lulzsecmuslimsworld",
     "category": "telegram_threat_actors",
     "description": "SH7 G4NG"
