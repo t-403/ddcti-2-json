@@ -155,6 +155,11 @@
     "description": "HOHEKAMMER"
   },
   {
+    "indicator": "http://icefozomd2irxtl7ozyycevs4ggvffxmyvecninrczdv3j2vpmx23tad.onion/",
+    "category": "forum",
+    "description": "ICEFORUMS (Dark)"
+  },
+  {
     "indicator": "http://kcc.cat",
     "category": "forum",
     "description": "KCC"
@@ -3753,6 +3758,11 @@
     "indicator": "http://t33zoj4qwv455fog7qnb2azi5xcdxkixughmmduzbw2rtdgryqfbh6id.onion/",
     "category": "ransomware_gang",
     "description": "MEDUZA LOCKER"
+  },
+  {
+    "indicator": "http://takeovermbi5fpbyxgdda2pj2arpk4al6pw3syrmqs52c2pwtydt37ad.onion",
+    "category": "ransomware_gang",
+    "description": "TAKEOVER - 057183044a27775f80d63b77abbb4a0b7c9259bc4b550a98709dc3532632f93751"
   },
   {
     "indicator": "http://termiteuslbumdge2zmfmfcsrvmvsfe4gvyudc5j6cdnisnhtftvokid.onion",
