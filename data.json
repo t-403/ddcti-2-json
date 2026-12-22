@@ -4750,6 +4750,11 @@
     "description": "Official SH contact"
   },
   {
+    "indicator": "https://t.me/+cJWfJ5Ptqik4ZmY1",
+    "category": "telegram_threat_actors",
+    "description": "SHINY CORP 3"
+  },
+  {
     "indicator": "https://t.me/+D2e-YSFvtAhhMWU1",
     "category": "telegram_threat_actors",
     "description": "BFRepoV4Files | Type of attacks: DataLeaks"
