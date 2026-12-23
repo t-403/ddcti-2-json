@@ -4695,11 +4695,6 @@
     "description": "NoName057(16) - ES"
   },
   {
-    "indicator": "https://t.me/+35h5P-WxO6MyMTJh",
-    "category": "telegram_threat_actors",
-    "description": "SH Groups 2"
-  },
-  {
     "indicator": "https://t.me/+3ZYKShO-lpM2NTM1",
     "category": "telegram_threat_actors",
     "description": "Escanors Official"
@@ -4708,11 +4703,6 @@
     "indicator": "https://t.me/+49cZBMi4e605ZmJi",
     "category": "telegram_threat_actors",
     "description": "team1914_ru | Type of attacks: DDoS"
-  },
-  {
-    "indicator": "https://t.me/+5Q-AbruRPvs1ODg1",
-    "category": "telegram_threat_actors",
-    "description": "Team1914_official | Type of attacks: DDoS"
   },
   {
     "indicator": "https://t.me/+5UAb5KgYPChiMzhk",
@@ -4745,16 +4735,6 @@
     "description": "AresLoader"
   },
   {
-    "indicator": "https://t.me/+bcLw92YXGD9kZWNk",
-    "category": "telegram_threat_actors",
-    "description": "Tor Zireael"
-  },
-  {
-    "indicator": "https://t.me/+c6YjupW8zIVkOTQ1",
-    "category": "telegram_threat_actors",
-    "description": "Official SH contact"
-  },
-  {
     "indicator": "https://t.me/+cJWfJ5Ptqik4ZmY1",
     "category": "telegram_threat_actors",
     "description": "SHINY CORP 3"
@@ -4773,11 +4753,6 @@
     "indicator": "https://t.me/+dfsmbbuDp4s5YzJk",
     "category": "telegram_threat_actors",
     "description": "NoName057(16) - FR"
-  },
-  {
-    "indicator": "https://t.me/+DrRnoicKhmM2NjBl",
-    "category": "telegram_threat_actors",
-    "description": "SH - PART 5"
   },
   {
     "indicator": "https://t.me/+eb5QyBumgG4xOGU9",
@@ -4800,34 +4775,14 @@
     "description": "Sector16/S16 #Killnet"
   },
   {
-    "indicator": "https://t.me/+iK7ypBGWTUJlOGI0",
-    "category": "telegram_threat_actors",
-    "description": "Z-Pentest"
-  },
-  {
     "indicator": "https://t.me/+ipEzVrjM43NkODc0",
     "category": "telegram_threat_actors",
     "description": "AKATSUKI gang (Algerian Ministry breach)"
   },
   {
-    "indicator": "https://t.me/+is1gFZnRfK40YmY1",
-    "category": "telegram_threat_actors",
-    "description": "SH - PART 2"
-  },
-  {
     "indicator": "https://t.me/+jCjbvdsUSJIzN2Vl",
     "category": "telegram_threat_actors",
     "description": "The Collective Sentinel"
-  },
-  {
-    "indicator": "https://t.me/+jwNpFQT7WMw5Mjg0",
-    "category": "telegram_threat_actors",
-    "description": "DDoSia Project"
-  },
-  {
-    "indicator": "https://t.me/+knSjTUFyz2k5N2U1",
-    "category": "telegram_threat_actors",
-    "description": "SH - PART 4"
   },
   {
     "indicator": "https://t.me/+l2fmYlvJnTA2MTc0",
@@ -4855,16 +4810,6 @@
     "description": "Data Globe | Type of attacks: Data Breach"
   },
   {
-    "indicator": "https://t.me/+mkenB9QfhQliMDZk",
-    "category": "telegram_threat_actors",
-    "description": "DDoSia Project"
-  },
-  {
-    "indicator": "https://t.me/+mwIXV9Zifx45NTEx",
-    "category": "telegram_threat_actors",
-    "description": "NoName057(16)"
-  },
-  {
     "indicator": "https://t.me/+n0Z8jU9JpgEwOTY9",
     "category": "telegram_threat_actors",
     "description": "GARUDIANS INDO BLACK HAT"
@@ -4880,24 +4825,9 @@
     "description": "BreachForums (bf.st) | Type of attacks: Forum"
   },
   {
-    "indicator": "https://t.me/+q3YVsglIc-c0ZTQx",
-    "category": "telegram_threat_actors",
-    "description": "NoName057(16)"
-  },
-  {
-    "indicator": "https://t.me/+QtwXY6nRr_8wODI1",
-    "category": "telegram_threat_actors",
-    "description": "SH - PART 3"
-  },
-  {
     "indicator": "https://t.me/+rA5BG6LgMEEyYzJk",
     "category": "telegram_threat_actors",
     "description": "Houthi Hacker 711"
-  },
-  {
-    "indicator": "https://t.me/+s4lixGcPk_hlOTMx",
-    "category": "telegram_threat_actors",
-    "description": "NoName057(16)"
   },
   {
     "indicator": "https://t.me/+SixmeKWogKY1NTk0",
@@ -4915,19 +4845,9 @@
     "description": "Killnet Store Chat"
   },
   {
-    "indicator": "https://t.me/+VCbIg0TBi4BjY2Nh",
-    "category": "telegram_threat_actors",
-    "description": "NoName057(16)"
-  },
-  {
     "indicator": "https://t.me/+WCSE2vgon6IYGLgz",
     "category": "telegram_threat_actors",
     "description": ""
-  },
-  {
-    "indicator": "https://t.me/+wP33Q9NXAURlMzNk",
-    "category": "telegram_threat_actors",
-    "description": "AnonSec | Type of attacks: DDoS"
   },
   {
     "indicator": "https://t.me/+XhceuAZW9QJkOWJl",
@@ -4940,11 +4860,6 @@
     "description": "Escanors Marketplace"
   },
   {
-    "indicator": "https://t.me/+y5wwDVXk9Yg0NWQx",
-    "category": "telegram_threat_actors",
-    "description": "NoName057(16) eng vers"
-  },
-  {
     "indicator": "https://t.me/+ye4j_c5d3WNiMjky",
     "category": "telegram_threat_actors",
     "description": "NoName057(16) eng vers"
@@ -4953,11 +4868,6 @@
     "indicator": "https://t.me/+yHbZsasiHkE0MWYy",
     "category": "telegram_threat_actors",
     "description": "Elite Squad Chat"
-  },
-  {
-    "indicator": "https://t.me/+yM1NGYGCKQk3MGIx",
-    "category": "telegram_threat_actors",
-    "description": "NoName057(16)"
   },
   {
     "indicator": "https://t.me/+YR89p_rg8Oo0Y2Ux",
@@ -5415,11 +5325,6 @@
     "description": "Dark Storm Team"
   },
   {
-    "indicator": "https://t.me/darkstormteam9",
-    "category": "telegram_threat_actors",
-    "description": "Dark Storm Team"
-  },
-  {
     "indicator": "https://t.me/Darkstormteamback",
     "category": "telegram_threat_actors",
     "description": "Dark Storm Team"
@@ -5570,11 +5475,6 @@
     "description": "Database Email Lists and Numbers Lists | Type of attacks: combos"
   },
   {
-    "indicator": "https://t.me/espeonsh",
-    "category": "telegram_threat_actors",
-    "description": "ShinyHunters/Lapsus$/UNC6783"
-  },
-  {
     "indicator": "https://t.me/EternityMalwareTeam",
     "category": "telegram_threat_actors",
     "description": "Eternity Malware"
@@ -5623,11 +5523,6 @@
     "indicator": "https://t.me/freshtoolsnet",
     "category": "telegram_threat_actors",
     "description": "Freshtools Market"
-  },
-  {
-    "indicator": "https://t.me/gangexposed_eng",
-    "category": "telegram_threat_actors",
-    "description": "Gang Exposed Chat"
   },
   {
     "indicator": "https://t.me/garudasec4",
@@ -5905,11 +5800,6 @@
     "description": "HomeLand Justice"
   },
   {
-    "indicator": "https://t.me/KALOSHA319",
-    "category": "telegram_threat_actors",
-    "description": "Kal Egy 319"
-  },
-  {
     "indicator": "https://t.me/kedirisecteam",
     "category": "telegram_threat_actors",
     "description": "KEDIRISECTEAM | Type of attacks: DDoS"
@@ -6150,11 +6040,6 @@
     "description": "New Blood Project"
   },
   {
-    "indicator": "https://t.me/NewUNC6783",
-    "category": "telegram_threat_actors",
-    "description": "UNC6783"
-  },
-  {
     "indicator": "https://t.me/nightmare_hacker",
     "category": "telegram_threat_actors",
     "description": "NIGHTMARE"
@@ -6163,11 +6048,6 @@
     "indicator": "https://t.me/nightspire_breach",
     "category": "telegram_threat_actors",
     "description": "Nightspire breach"
-  },
-  {
-    "indicator": "https://t.me/nnm05716fra",
-    "category": "telegram_threat_actors",
-    "description": "NoName057(16) - FR"
   },
   {
     "indicator": "https://t.me/normalhuntercrime",
@@ -6525,11 +6405,6 @@
     "description": "Team1914_backup | Type of attacks: DDoS"
   },
   {
-    "indicator": "https://t.me/team1914_official",
-    "category": "telegram_threat_actors",
-    "description": "Team1914_official_Chat | Type of attacks: DDoS"
-  },
-  {
     "indicator": "https://t.me/team1916",
     "category": "telegram_threat_actors",
     "description": "TEAM1916"
@@ -6703,11 +6578,6 @@
     "indicator": "https://t.me/win_def",
     "category": "telegram_threat_actors",
     "description": "Windef"
-  },
-  {
-    "indicator": "https://t.me/wiped404",
-    "category": "telegram_threat_actors",
-    "description": "Wiped | Type of attacks: DDoS"
   },
   {
     "indicator": "https://t.me/wwhsmi",
