@@ -2435,7 +2435,7 @@
     "description": "LOKI - 7290408F9A2C4D60FB77CB9CEE25E177F07C47BD22A437137CB4E60D3B1C692EBB1BA203A90F (Tox)"
   },
   {
-    "indicator": "http://e27z5kd2rjsern2gpgukhcioysqlfquxgf7rxpvcwepxl4lfc736piyd.onion/",
+    "indicator": "http://e27z5kd2rjsern2gpgukhcioysqlfquxgf7rxpvcwepxl4lfc736piyd.onion",
     "category": "ransomware_gang",
     "description": "DISPOSSESSOR (Dark)"
   },
@@ -2635,11 +2635,6 @@
     "description": "CHORT"
   },
   {
-    "indicator": "http://hgxyonufefcglpekxma55fttev3lcfucrf7jvep2c3j6447cjroadead.onion/",
-    "category": "ransomware_gang",
-    "description": "Cyberfeeddigest"
-  },
-  {
     "indicator": "http://hhevzhgcokx6xlzh4o4exuo2kryy6ectpb7trm5ut2g3u4trskptv7ad.onion",
     "category": "ransomware_gang",
     "description": "CURIOUS WORM"
@@ -2748,6 +2743,11 @@
     "indicator": "http://incptbug3ziqym4rhgsj7h7hbpzt3v4ympcf42gsdb5haqq237fziaad.onion",
     "category": "ransomware_gang",
     "description": "INCEPTION - 820328ad9effb2f0855cea50018592bc3bec3765798ca76a5e3e73d691235195"
+  },
+  {
+    "indicator": "http://io5eso7g5lblpq5jq5qyfsqvt45s7t3hsvw2k3wj7rm6ftekn6fadgqd.onion",
+    "category": "ransomware_gang",
+    "description": "DATA LEAKS"
   },
   {
     "indicator": "http://ipi4tiumgzjsym6pyuzrfqrtwskokxokqannmd6sa24shvr7x5kxdvqd.onion",
@@ -3245,6 +3245,11 @@
     "description": "LEAKNET"
   },
   {
+    "indicator": "http://nm6wesaejdysih6oyr3qarle6wy36kcm4is6xnpvsfokrsh3qjvyloyd.onion",
+    "category": "ransomware_gang",
+    "description": "ROOKLOCKER - E44DE915BCDB8BF313F568CDDDED41730ACFBA9028B4EF8E50B487A9F56C9A7D00EB165A040E"
+  },
+  {
     "indicator": "http://nn5ua7gc7jkllpoztymtfcu64yjm7znlsriq3a6v5kw7l6jvirnczyyd.onion",
     "category": "ransomware_gang",
     "description": "LAMBDA (Victim Site)"
@@ -3440,6 +3445,11 @@
     "description": "RA GROUP"
   },
   {
+    "indicator": "http://paradxwr67n5awovr3y2lzbpxuyvucl42l3qpg2qpl6wf2agfulor7ad.onion",
+    "category": "ransomware_gang",
+    "description": "PARADOX"
+  },
+  {
     "indicator": "http://payloadrz5yw227brtbvdqpnlhq3rdcdekdnn3rgucbcdeawq2v6vuyd.onion",
     "category": "ransomware_gang",
     "description": "PAYLOAD"
@@ -3468,6 +3478,11 @@
     "indicator": "http://po4tq2brx4rgwbdx4mac24fz34uuuf7oigosebp32n2462m2vxl6biqd.onion/wall_of_shame",
     "category": "ransomware_gang",
     "description": "DESOLATOR"
+  },
+  {
+    "indicator": "http://pondkdvgg3hphaoebns45c3w3rwwet3we2efetn3sijeshuvnr3rkrqd.onion",
+    "category": "ransomware_gang",
+    "description": "IVY GLIMMER - 05f0d834412b8547981f8cbf3c57f5a9782f0c9c0c53e9138ddc1bced5b33df673"
   },
   {
     "indicator": "http://prinzfkbjiazbrur4mjje6mntjc4vydx3iatkkzycufoylqcoo4y7pqd.onion",
@@ -4013,6 +4028,11 @@
     "indicator": "http://xbkv2qey6u3gd3qxcojynrt4h5sgrhkar6whuo74wo63hijnn677jnyd.onion/",
     "category": "ransomware_gang",
     "description": "FOG"
+  },
+  {
+    "indicator": "http://xcorp6y4jbk7jc6gfsczja7m5zts6p5or65davaiqq2rctmxdolzvhqd.onion",
+    "category": "ransomware_gang",
+    "description": "XCORP"
   },
   {
     "indicator": "http://xfv4jzckytb4g3ckwemcny3ihv4i5p4lqzdpi624cxisu35my5fwi5qd.onion",

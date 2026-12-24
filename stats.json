@@ -1,11 +1,11 @@
 {
-  "total": 1359,
+  "total": 1363,
   "by_category": {
     "forum": 243,
     "markets": 134,
     "telegram_threat_actors": 397,
     "telegram_infostealer": 56,
     "twitter_threat_actors": 24,
-    "ransomware_gang": 505
+    "ransomware_gang": 509
   }
 }
