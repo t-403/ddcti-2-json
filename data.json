@@ -2380,6 +2380,11 @@
     "description": "DATA CARRY"
   },
   {
+    "indicator": "http://ddaztq2ky4enz7bh33zmza33iqov74ms6wsk3sayxwzbpr3c3cf4naqd.onion:5000",
+    "category": "ransomware_gang",
+    "description": "EXODUS"
+  },
+  {
     "indicator": "http://destell6tk2la7w4d7d4apfzsywbt2lsdpui7i2rsfyrike7pxolrbyd.onion",
     "category": "ransomware_gang",
     "description": "DESTELLO"
