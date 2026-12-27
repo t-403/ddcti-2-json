@@ -1935,6 +1935,11 @@
     "description": "XP95 - session: 05d3d75e8370cfc72c7a563c9880995eaf4c33f1bd42a5d4e9cd65e713b190c934 - https://keybase.io/XP95 - https://breachforums.as/User-XP95"
   },
   {
+    "indicator": "http://3amqcwxzy6sys42zh6n6wd2f6mhczphztifv5w6bmbvmpkjm3xv5ccad.onion",
+    "category": "ransomware_gang",
+    "description": "VANTACORE"
+  },
+  {
     "indicator": "http://3bnusfu2lgk5at43ceu7cdok5yv4gfbono2jv57ho74ucjvc7czirfid.onion/leaked-data",
     "category": "ransomware_gang",
     "description": "RADAR"
@@ -2545,6 +2550,11 @@
     "description": "RANSOM HUB Archives"
   },
   {
+    "indicator": "http://fqn2t3mjt62j3sofi6rzyr7nxi6suckn64jcnijpytrkjrucqi2vx7qd.onion",
+    "category": "ransomware_gang",
+    "description": "EXFS - exfs@protonmail.com"
+  },
+  {
     "indicator": "http://funksecsekgasgjqlzzkmcnutrrrafavpszijoilbd6z3dkbzvqu43id.onion",
     "category": "ransomware_gang",
     "description": "FUNKSEC"
@@ -2563,6 +2573,11 @@
     "indicator": "http://gammax6w3dkfdjfrjthtmqzsioue52vzy6lz54qy6jcvmogfpubutjyd.onion",
     "category": "ransomware_gang",
     "description": "GAMMAX - 536976A38B4C32F04AFD426CD44B77340028FA338FD58236F533872CB6D7F63B63C99A6A0B30"
+  },
+  {
+    "indicator": "http://gc2djqf4hpk3qe3f6qt3uhzdz4lkiec3537c42kz6unheglhfwcr4oad.onion",
+    "category": "ransomware_gang",
+    "description": "RX00RX - rx00rx@proton.me - session: 058ee23f0b62a60c5d3de98a5eb39fc60520f93c40d623b74c88803a7463b4e658"
   },
   {
     "indicator": "http://genesis6ixpb5mcy4kudybtw5op2wqlrkocfogbnenz3c647ibqixiad.onion",
@@ -2692,7 +2707,7 @@
   {
     "indicator": "http://i7loab6thvz4lb7jdr3qoeumbvilwhbgnwsctnlfmvsv7g5s3vsiw6yd.onion",
     "category": "ransomware_gang",
-    "description": "FALCON("
+    "description": "FALCON"
   },
   {
     "indicator": "http://iacjvmxjb2ivqkxxzmde4w6g53gn6ym7c3g6mfifvejyhqtp4wrkypyd.onion/",
@@ -3395,6 +3410,11 @@
     "description": "TRIPLE X"
   },
   {
+    "indicator": "http://okoxtu56sdu3fe67psul637lesspv723sdmfei26xwg57m6i44qjfwad.onion",
+    "category": "ransomware_gang",
+    "description": "MEMORY HOLE"
+  },
+  {
     "indicator": "http://om6q4a6cyipxvt7ioudxt24cw4oqu4yodmqzl25mqd2hgllymrgu4aqd.onion",
     "category": "ransomware_gang",
     "description": "ANUBIS - Session:05d2edf73f36e59991a118f2529b57ea12422b155e48e37e2f2b21d2b6a5f8041a - qTox:35421788C5D0A82C32B450BEC5CB8A02F7B1385A3E722A91988AA8A2D424F47B672A5A2F948F - https://x.com/Anubis__media - E-mail:anubisit@onionmail.org"
@@ -3427,7 +3447,7 @@
   {
     "indicator": "http://osiris3cis6yty3tv3itsqw5ks6ovhqursfezkogmtian47synembtad.onion",
     "category": "ransomware_gang",
-    "description": "OSIRIS( - Tox 0C0DA11B968A62B5C51D509A863F9D7CC3E93E849B68DA0D6B293F6317C39545FFEB2D816F43 - Session 05a3822ca6625750b845f2c19ba41f0a2dc18017a41e4c258f199063f50e67c919"
+    "description": "OSIRIS - Tox 0C0DA11B968A62B5C51D509A863F9D7CC3E93E849B68DA0D6B293F6317C39545FFEB2D816F43 - Session 05a3822ca6625750b845f2c19ba41f0a2dc18017a41e4c258f199063f50e67c919"
   },
   {
     "indicator": "http://owt3kwkxod2pvxlv3uljzskfhebhrhoedrh5gqrxyyd6rrco4frzj5ad.onion",
@@ -3625,6 +3645,11 @@
     "description": "SAFEPAY"
   },
   {
+    "indicator": "http://samuraifvfvuxuch5ps2kdt3symnqjcqx5fylux5halwzpnel5in4fyd.onion",
+    "category": "ransomware_gang",
+    "description": "SAMURAI - session: 0583e3874b036f28fdca801a2bd7021ba5566b32464ed4bb1d3ebe75f464fbd043"
+  },
+  {
     "indicator": "http://santat7kpllt6iyvqbr7q4amdv6dzrh6paatvyrzl7ry3zm72zigf4ad.onion",
     "category": "ransomware_gang",
     "description": "CLOP"
@@ -3778,11 +3803,6 @@
     "indicator": "http://t33zoj4qwv455fog7qnb2azi5xcdxkixughmmduzbw2rtdgryqfbh6id.onion",
     "category": "ransomware_gang",
     "description": "MEDUSA LOCKER (aka BAVACAI"
-  },
-  {
-    "indicator": "http://t33zoj4qwv455fog7qnb2azi5xcdxkixughmmduzbw2rtdgryqfbh6id.onion/",
-    "category": "ransomware_gang",
-    "description": "MEDUZA LOCKER"
   },
   {
     "indicator": "http://takeovermbi5fpbyxgdda2pj2arpk4al6pw3syrmqs52c2pwtydt37ad.onion",
@@ -4088,6 +4108,11 @@
     "indicator": "http://yrz6bayqwhleymbeviter7ejccxm64sv2ppgqgderzgdhutozcbbhpqd.onion",
     "category": "ransomware_gang",
     "description": "Apos Security - E6DE9A810847293EC993A6FFCF615F43178489048D2974C215B2D1BAEED3A950432030DA3572"
+  },
+  {
+    "indicator": "http://ywdgnifpexpd6s3mt37ym4zohg33msociqz7mcgy5quaacgee3o2mfyd.onion",
+    "category": "ransomware_gang",
+    "description": "TEAM13"
   },
   {
     "indicator": "http://yywhylvqeqynzik6ibocb53o2nat7lmzn5ynjpar3stndzcgmy6dkgid.onion",
