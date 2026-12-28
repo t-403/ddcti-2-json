@@ -3995,6 +3995,11 @@
     "description": "WARDEN"
   },
   {
+    "indicator": "http://wasp7s3zs46vu5speix3okpm46u775nzzuf6li64w4jduvr4vy2gnlid.onion",
+    "category": "ransomware_gang",
+    "description": "WASP - B3DCC1FC91246085737429EBADFE048C4C4269E521D0938562B3EB575914EF4A199BDC361D89"
+  },
+  {
     "indicator": "http://weepangrbqjfsxd2noz4bmolztnqsma3vw4c6qfnbfusadzd2m26emqd.onion/",
     "category": "ransomware_gang",
     "description": "WALocker"
