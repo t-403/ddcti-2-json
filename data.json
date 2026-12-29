@@ -4850,11 +4850,6 @@
     "description": "TCG"
   },
   {
-    "indicator": "https://t.me/+PugKarImuyQ1NDI1",
-    "category": "telegram_threat_actors",
-    "description": "BreachForums (bf.st) | Type of attacks: Forum"
-  },
-  {
     "indicator": "https://t.me/+rA5BG6LgMEEyYzJk",
     "category": "telegram_threat_actors",
     "description": "Houthi Hacker 711"
