@@ -970,6 +970,11 @@
     "description": "PWNFORUMS (Deep) - https://t.me/PwnForums"
   },
   {
+    "indicator": "https://pwsforums.pw",
+    "category": "forum",
+    "description": "PWSFORUMS (Deep) - https://t.me/PwsForums"
+  },
+  {
     "indicator": "https://raidforums.ru/",
     "category": "forum",
     "description": "RAID FORUMS - https://t.me/RaidForumsHub"
@@ -4745,11 +4750,6 @@
     "description": "Universe Cloud"
   },
   {
-    "indicator": "https://t.me/+-LnbBPs3xMo0ZWQ0",
-    "category": "telegram_threat_actors",
-    "description": "NoName057(16) - ES"
-  },
-  {
     "indicator": "https://t.me/+3ZYKShO-lpM2NTM1",
     "category": "telegram_threat_actors",
     "description": "Escanors Official"
@@ -4775,11 +4775,6 @@
     "description": "Openbullet Config Service"
   },
   {
-    "indicator": "https://t.me/+_kTrMenwSBo5OGMx",
-    "category": "telegram_threat_actors",
-    "description": "BLACK-ERIS | Type of attacks: Ransomware gang"
-  },
-  {
     "indicator": "https://t.me/+AAAAAFNLmVP0ZCy51tNOig",
     "category": "telegram_threat_actors",
     "description": "Forum"
@@ -4803,16 +4798,6 @@
     "indicator": "https://t.me/+DdTJZYISZSs0MzRk",
     "category": "telegram_threat_actors",
     "description": "Hyder_N3x Buckup Channel | Type of attacks: DDoS"
-  },
-  {
-    "indicator": "https://t.me/+dfsmbbuDp4s5YzJk",
-    "category": "telegram_threat_actors",
-    "description": "NoName057(16) - FR"
-  },
-  {
-    "indicator": "https://t.me/+eb5QyBumgG4xOGU9",
-    "category": "telegram_threat_actors",
-    "description": "NoName057(16) - RU"
   },
   {
     "indicator": "https://t.me/+f6HgnXuFRiIxMzhk",
@@ -4845,19 +4830,9 @@
     "description": "Bucket Leaks | Type of attacks: Data Leaks"
   },
   {
-    "indicator": "https://t.me/+L6MrKnau6XoyY2Q1",
-    "category": "telegram_threat_actors",
-    "description": "NoName057(16) - DE"
-  },
-  {
     "indicator": "https://t.me/+Lj3K9WgZFrxkNDY1",
     "category": "telegram_threat_actors",
     "description": "OBSCURION"
-  },
-  {
-    "indicator": "https://t.me/+lmmAJ5BGCn9lMWJl",
-    "category": "telegram_threat_actors",
-    "description": "NoName057(16) - IT"
   },
   {
     "indicator": "https://t.me/+lPVDPudjxSE0M2Q1",
@@ -5248,11 +5223,6 @@
     "indicator": "https://t.me/crackcodes",
     "category": "telegram_threat_actors",
     "description": "Data Leaks"
-  },
-  {
-    "indicator": "https://t.me/CrazyHuntersTeam",
-    "category": "telegram_threat_actors",
-    "description": "Crazy Hunters Team | Type of attacks: Ransomware gang"
   },
   {
     "indicator": "https://t.me/crewcomboteams",
@@ -5780,11 +5750,6 @@
     "description": "Infinity Hackers By"
   },
   {
-    "indicator": "https://t.me/infrastructuredestruction",
-    "category": "telegram_threat_actors",
-    "description": "Infrastructure Destruction Squad"
-  },
-  {
     "indicator": "https://t.me/infrastructurek",
     "category": "telegram_threat_actors",
     "description": "infrastructure destruction squad"
@@ -6265,11 +6230,6 @@
     "description": "RansomTeam Chat"
   },
   {
-    "indicator": "https://t.me/Ransomwareg",
-    "category": "telegram_threat_actors",
-    "description": "BLACKNET-00 Ransomware"
-  },
-  {
     "indicator": "https://t.me/RansomwareTeam",
     "category": "telegram_threat_actors",
     "description": "Ransomware Team"
@@ -6453,11 +6413,6 @@
     "indicator": "https://t.me/TE1915",
     "category": "telegram_threat_actors",
     "description": "1915 team"
-  },
-  {
-    "indicator": "https://t.me/team1914_backup",
-    "category": "telegram_threat_actors",
-    "description": "Team1914_backup | Type of attacks: DDoS"
   },
   {
     "indicator": "https://t.me/team1916",
@@ -6718,11 +6673,6 @@
     "indicator": "https://t.me/ZxS3xx",
     "category": "telegram_threat_actors",
     "description": "ZxS3C🪬"
-  },
-  {
-    "indicator": "https://t.me/zzzszzsd",
-    "category": "telegram_threat_actors",
-    "description": "infrastructure destruction squad 聊天"
   },
   {
     "indicator": "https://telegram.me/Defacement",
