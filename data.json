@@ -790,6 +790,11 @@
     "description": "LEAKED"
   },
   {
+    "indicator": "https://leaked.my/",
+    "category": "forum",
+    "description": "LEAKED.MY"
+  },
+  {
     "indicator": "https://leakforum.io",
     "category": "forum",
     "description": "LEAK FORUM - https://t.me/leakforumio"
@@ -2480,6 +2485,11 @@
     "description": "BLACK WATER"
   },
   {
+    "indicator": "http://el662ez353zjlys34q4bexmqmflu2j67cpucwh523ghap6am6jwfdxad.onion",
+    "category": "ransomware_gang",
+    "description": "ATLAS - D544F57CFC31679C4295AC593336A6C3AE0789E1BFA2DF2E6770FAE725374E638E31EE211115"
+  },
+  {
     "indicator": "http://elqfbcx5nofwtqfookqml7ltx2g6q6tmddys6e25vgu3al2meim6cbqd.onion",
     "category": "ransomware_gang",
     "description": "WARLOCK"
@@ -2843,6 +2853,26 @@
     "indicator": "http://knottqkzn5zrqwpwhw6ebolftmwupbzidtjjpx3femppas4hscx76cad.onion",
     "category": "ransomware_gang",
     "description": "KN0TT"
+  },
+  {
+    "indicator": "http://kodot75oc47rngrtmv3ogty4ry2o27qtd26htegm2lraci3szfjdxeyd.onion",
+    "category": "ransomware_gang",
+    "description": "KODOT"
+  },
+  {
+    "indicator": "http://kodotu64qla5kva3f4z7t4scpyqxbvhslffrp5ogzjsn74ytwwui43ad.onion",
+    "category": "ransomware_gang",
+    "description": "KODOT"
+  },
+  {
+    "indicator": "http://kodotvnmhreb2idxb44mbtgbeydyccsumw4ri63avahrtqhriryufhyd.onion",
+    "category": "ransomware_gang",
+    "description": "KODOT"
+  },
+  {
+    "indicator": "http://kodotzknxqvpdoysapkaubmaotcrzy5p5ll5dqoo6cbkg7hmuua4jqid.onion",
+    "category": "ransomware_gang",
+    "description": "KODOT"
   },
   {
     "indicator": "http://kotikkkgwkvwbvsy7ipjn5jvpo4ir7cvqc5w4aiemmjl5hugx5rb5fid.onion",
@@ -3360,6 +3390,11 @@
     "description": "CYCLOPS"
   },
   {
+    "indicator": "http://nullsetmdwgetgxikfpxxqz63hxqdr6w5hf6ggkzdt2qalsacikmlxqd.onion",
+    "category": "ransomware_gang",
+    "description": "NULLSET"
+  },
+  {
     "indicator": "http://nv5lbsrr4rxmewzmpe25nnalowe4ga7ki6yfvit3wlpu7dfc36pyh4ad.onion/Insane.html",
     "category": "ransomware_gang",
     "description": "INSANE"
@@ -3588,6 +3623,11 @@
     "indicator": "http://raworldw32b2qxevn3gp63pvibgixr4v75z62etlptg3u3pmajwra4ad.onion",
     "category": "ransomware_gang",
     "description": "RAWORLD"
+  },
+  {
+    "indicator": "http://redjohndh7ggxwlmkclascdjoqpzkmsbmju2nf3wxb3bgvstyzv5nfyd.onion",
+    "category": "ransomware_gang",
+    "description": "RED JOHN"
   },
   {
     "indicator": "http://rgleaktxuey67yrgspmhvtnrqtgogur35lwdrup4d3igtbm3pupc4lyd.onion",
