@@ -2025,6 +2025,11 @@
     "description": "SATAN LOCK - CF7175635116009D235F2BC2C657CB4DF1B18317D4EADD30F8238C33E2D2116851C9344C774D"
   },
   {
+    "indicator": "http://5i66o7lcfuwxus66qz2vsxuovf33qym3gds65iu75cjyzstz7uqj5rqd.onion",
+    "category": "ransomware_gang",
+    "description": "BLACKLEDGER"
+  },
+  {
     "indicator": "http://5vphklgizbimeq5l4yt274p533fgirhqnjhjuppcp2ibteavmro5fzad.onion",
     "category": "ransomware_gang",
     "description": "DARK VAULT (mirror 1)"
@@ -3628,6 +3633,11 @@
     "indicator": "http://redjohndh7ggxwlmkclascdjoqpzkmsbmju2nf3wxb3bgvstyzv5nfyd.onion",
     "category": "ransomware_gang",
     "description": "RED JOHN"
+  },
+  {
+    "indicator": "http://redpipeeytqqg3zwls7xw6rapist4pdsxmtx7m3poglmvbf4r62jbpyd.onion",
+    "category": "ransomware_gang",
+    "description": "REDPIPE"
   },
   {
     "indicator": "http://rgleaktxuey67yrgspmhvtnrqtgogur35lwdrup4d3igtbm3pupc4lyd.onion",
